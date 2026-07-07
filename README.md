@@ -17,7 +17,7 @@ IT and infrastructure professional with hands-on experience supporting hybrid Wi
 - Systems, networking, and virtualization background
 - Currently building fluency in **Go** and **Python**
 - **B.S. in Cybersecurity**, West Virginia University
-- CCNA certified
+- CCNA & Security+ certified
 
 ---
 
