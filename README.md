@@ -12,7 +12,7 @@
 
 ### About Me
 
-IT and infrastructure professional with hands-on experience supporting hybrid Windows/Linux environments, enterprise networking, and virtualization. I focus on keeping systems reliable, and I'm currently deepening my software side with **Go** and **Python**.
+IT and infrastructure professional with hands-on experience supporting hybrid Windows/Linux environments, enterprise networking, and virtualization. Learning cloud with AWS, and currently deepening my software side with **Go** and **Python**.
 
 - Systems, networking, and virtualization background
 - Currently building fluency in **Go** and **Python**
