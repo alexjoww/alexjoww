@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Alex+Walker;IT+%26+Infrastructure+Professional;Learning+Go+%26+Python" alt="Typing banner" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Alex+Walker;IT+Professional;Learning+Cloud+Go+%26+Python" alt="Typing banner" />
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ### About Me
 
-IT and infrastructure professional with hands-on experience supporting hybrid Windows/Linux environments, enterprise networking, and virtualization. Learning cloud with AWS, and currently deepening my software side with **Go** and **Python**.
+IT professional with hands-on experience supporting hybrid Windows/Linux environments, enterprise networking, and virtualization. Learning cloud with AWS, **Go**, and **Python**.
 
 - Systems, networking, and virtualization background
 - Currently building fluency in **Go** and **Python**
